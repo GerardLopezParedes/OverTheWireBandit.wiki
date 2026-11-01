@@ -17,7 +17,7 @@ Contrasenya Ubuntu dins de Windows
 
 ![image.png](image%202.png)
 
-[Estudiar per l’exàmen](https://app.notion.com/p/Estudiar-per-l-ex-men-170133f1141980c59b15db3b6e636bf7?pvs=21)
+[Estudiar per l’exàmen]
 
 ## Comandos utils
 
